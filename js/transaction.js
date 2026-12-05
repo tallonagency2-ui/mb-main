@@ -13,314 +13,323 @@ document.addEventListener("DOMContentLoaded", () => {
            NGÀY 04/12/2026
         ========================== */
 
-        {
-            id: "IN001",
-            type: "income",
-            amount: 21000000,
-            date: "2026-12-05",
-            time: "16:35:27",
-            accountName: "HOANG MINH LONG",
-            accountNumber: "739284750",
-            description:
-                "HOANG MINH LONG QAATXM0070 APPMB21 thanh toan",
-            code: "FT26197849221026"
-        },
+        
+{
+    id: "OUT001",
+    type: "outcome",
+    amount: 12300000,
+    date: "2026-12-05",
+    time: "18:24:17",
+    accountName: "NGUYEN HOANG DUY",
+    accountNumber: "583729146",
+    description:
+        "a7kd92mx41",
+    code: "FT26000000048371"
+},
+{
+    id: "IN001",
+    type: "income",
+    amount: 21000000,
+    date: "2026-12-05",
+    time: "16:35:27",
+    accountName: "HOANG MINH LONG",
+    accountNumber: "739284750",
+    description:
+        "HOANG MINH LONG QAATXM0070 APPMB21 thanh toan",
+    code: "FT26197849221026"
+},
+{
+    id: "OUT002",
+    type: "outcome",
+    amount: 5800000,
+    date: "2026-12-04",
+    time: "15:37:29",
+    accountName: "TRAN THI THAO",
+    accountNumber: "72946185",
+    description:
+        "b8qn53lp62",
+    code: "FT26000000062759"
+},
+{
+    id: "IN002",
+    type: "income",
+    amount: 18600000,
+    date: "2026-12-04",
+    time: "09:18:52",
+    accountName: "TRAN QUOC BAO",
+    accountNumber: "582914637",
+    description:
+        "TRAN QUOC BAO HDFT2089 APPTX11 thanh toan",
+    code: "FT26197849221028"
+},
+{
+    id: "IN003",
+    type: "income",
+    amount: 32500000,
+    date: "2026-12-03",
+    time: "14:26:17",
+    accountName: "LE MINH KHANG",
+    accountNumber: "936148275",
+    description:
+        "LE MINH KHANG KHTT3901 APPMK88 thanh toan",
+    code: "FT26197849221030"
+},
+{
+    id: "OUT003",
+    type: "outcome",
+    amount: 21400000,
+    date: "2026-12-03",
+    time: "10:12:46",
+    accountName: "LE QUOC HUNG",
+    accountNumber: "416928573",
+    description:
+        "x4vm82kt19",
+    code: "FT26000000035184"
+},
+{
+    id: "IN004",
+    type: "income",
+    amount: 9400000,
+    date: "2026-12-02",
+    time: "08:42:06",
+    accountName: "PHAM THU TRANG",
+    accountNumber: "617350928",
+    description:
+        "PHAM THU TRANG DVTR5042 APPPT30 thanh toan",
+    code: "FT26197849221032"
+},
+{
+    id: "OUT004",
+    type: "outcome",
+    amount: 3500000,
+    date: "2026-12-01",
+    time: "14:58:23",
+    accountName: "PHAM NGOC LINH",
+    accountNumber: "82647139",
+    description:
+        "p6hd39qw75",
+    code: "FT26000000082946"
+},
+{
+    id: "IN005",
+    type: "income",
+    amount: 27800000,
+    date: "2026-12-01",
+    time: "10:57:39",
+    accountName: "VO HOANG NAM",
+    accountNumber: "493816275",
+    description:
+        "VO HOANG NAM HDVN6207 APPNM14 thanh toan",
+    code: "FT26197849221034"
+},
+{
+    id: "OUT005",
+    type: "outcome",
+    amount: 28700000,
+    date: "2026-11-30",
+    time: "09:46:15",
+    accountName: "VO THANH TUNG",
+    accountNumber: "935182764",
+    description:
+        "m2zr67bn48",
+    code: "FT26000000019635"
+},
+{
+    id: "IN006",
+    type: "income",
+    amount: 12300000,
+    date: "2026-11-30",
+    time: "07:54:21",
+    accountName: "BUI NGOC HAN",
+    accountNumber: "375194826",
+    description:
+        "BUI NGOC HAN TCNH4418 APPHN53 thanh toan",
+    code: "FT26197849221036"
+},
+{
+    id: "IN007",
+    type: "income",
+    amount: 35100000,
+    date: "2026-11-29",
+    time: "12:16:48",
+    accountName: "DOAN QUANG HUY",
+    accountNumber: "514738269",
+    description:
+        "DOAN QUANG HUY CNQH7721 APPHY67 thanh toan",
+    code: "FT26197849221038"
+},
+{
+    id: "OUT006",
+    type: "outcome",
+    amount: 9650000,
+    date: "2026-11-28",
+    time: "21:32:58",
+    accountName: "BUI ANH TUAN",
+    accountNumber: "371845926",
+    description:
+        "k9ta41vx83",
+    code: "FT26000000057428"
+},
 
-        {
-            id: "OUT001",
-            type: "outcome",
-            amount: 7500000,
-            date: "2026-12-05",
-            time: "15:32:37",
-            accountName: "VU HUY HOANG",
-            accountNumber: "48875187",
-            description:
-                "abd6eqd86d",
-            code: "FT26197849221027"
-        },
+{
+    id: "OUT006",
+    type: "outcome",
+    amount: 25,001,000,
+    date: "2026-11-28",
+    time: "19:28:13",
+    accountName: "VU HOANG MINH",
+    accountNumber: "24619671",
+    description:
+        "chuyen khoan XT43202035",
+    code: "FT26000000057428"
+},
 
-         {
-            id: "OUT001",
-            type: "outcome",
-            amount: 11000000,
-            date: "2026-12-05",
-            time: "13:35:13",
-            accountName: "NGUYEN THI HONG ANΗ",
-            accountNumber: "26145811",
-            description:
-                "VX0797870924",
-            code: "FT2473613024836"
-        },
-
-        {
-            id: "IN002",
-            type: "income",
-            amount: 17300000,
-            date: "2026-12-04",
-            time: "22:45:09",
-            accountName: "TRAN VAN AN",
-            accountNumber: "7284659100",
-            description:
-                "Chuyen khoan thanh toan tien hang",
-            code: "FT26197849221028"
-        },
-
-        {
-            id: "OUT002",
-            type: "outcome",
-            amount: 11000000,
-            date: "2026-12-04",
-            time: "21:22:55",
-            accountName: "TRAN HONG MAN",
-            accountNumber: "27681981",
-            description:
-                "PETYEUg762s15u",
-            code: "FT26197849221050"
-        },
-
-        {
-            id: "IN003",
-            type: "income",
-            amount: 16200000,
-            date: "2026-12-03",
-            time: "20:20:15",
-            accountName: "LE THI MAI",
-            accountNumber: "632518367311",
-            description:
-                "Thanh toan don hang thang 7",
-            code: "FT26197849221051"
-        },
-
-        {
-            id: "OUT003",
-            type: "outcome",
-            amount: 31000000,
-            date: "2026-12-03",
-            time: "19:00:37",
-            accountName: "DANG KHUONG DUY",
-            accountNumber: "1021249385",
-            description:
-                "DINH THUY KIEU TRANG 60285839",
-            code: "FT26197849221052"
-        },
  {
-            id: "OUT003",
-            type: "outcome",
-            amount: 130000000,
-            date: "2026-12-03",
-            time: "17:29:20",
-            accountName: "MA MY KEO",
-            accountNumber: "27186041",
-            description:
-                "Chuyen khoan QK4634161999",
-            code: "FT26197849221052"
-        },
+    id: "OUT006",
+    type: "outcome",
+    amount: 7300000,
+    date: "2026-11-28",
+    time: "17:32:58",
+    accountName: "BUI ANH TUAN",
+    accountNumber: "371845926",
+    description:
+        "k9ta41vx83",
+    code: "FT26000000057428"
+},       
+        
+{
+    id: "OUT007",
+    type: "outcome",
+    amount: 16700000,
+    date: "2026-11-27",
+    time: "11:08:37",
+    accountName: "DO MINH TRI",
+    accountNumber: "64829137",
+    description:
+        "w5gb72jd16",
+    code: "FT26000000093817"
+},
+{
+    id: "IN008",
+    type: "income",
+    amount: 15700000,
+    date: "2026-11-27",
+    time: "09:33:14",
+    accountName: "PHAN TIEN DUNG",
+    accountNumber: "806492175",
+    description:
+        "PHAN TIEN DUNG PDDH5182 APPDG26 thanh toan",
+    code: "FT26197849221040"
+},
+{
+    id: "OUT008",
+    type: "outcome",
+    amount: 4200000,
+    date: "2026-11-25",
+    time: "20:19:42",
+    accountName: "PHAN THI YEN",
+    accountNumber: "192763854",
+    description:
+        "n3cf85rs29",
+    code: "FT26000000046283"
+},
+{
+    id: "IN009",
+    type: "income",
+    amount: 8200000,
+    date: "2026-11-25",
+    time: "18:22:09",
+    accountName: "NGO THI MAI",
+    accountNumber: "639175284",
+    description:
+        "NGO THI MAI NTMH3024 APPMI19 thanh toan",
+    code: "FT26197849221042"
+},
+{
+    id: "OUT009",
+    type: "outcome",
+    amount: 33500000,
+    date: "2026-11-23",
+    time: "13:54:06",
+    accountName: "NGO VAN HIEU",
+    accountNumber: "857193462",
+    description:
+        "d8ql26hy51",
+    code: "FT26000000071592"
+},
+{
+    id: "IN010",
+    type: "income",
+    amount: 36800000,
+    date: "2026-11-23",
+    time: "10:56:18",
+    accountName: "VU DUC ANH",
+    accountNumber: "195846372",
+    description:
+        "VU DUC ANH TTDA8830 APPAN42 thanh toan",
+    code: "FT26197849221044"
+},
+{
+    id: "OUT010",
+    type: "outcome",
+    amount: 7800000,
+    date: "2026-11-22",
+    time: "08:36:51",
+    accountName: "VU THANH SON",
+    accountNumber: "29481675",
+    description:
+        "r7xp49mk63",
+    code: "FT26000000028641"
+},
+{
+    id: "IN011",
+    type: "income",
+    amount: 4700000,
+    date: "2026-11-21",
+    time: "15:39:07",
+    accountName: "HO THI NGOC",
+    accountNumber: "864203719",
+    description:
+        "HO THI NGOC DVNG1906 APPHC71 thanh toan",
+    code: "FT26197849221046"
+},
+{
+    id: "OUT011",
+    type: "outcome",
+    amount: 14200000,
+    date: "2026-11-20",
+    time: "16:21:39",
+    accountName: "HO QUANG VINH",
+    accountNumber: "763529418",
+    description:
+        "v4as91tn37",
+    code: "FT26000000065389"
+},
+{
+    id: "OUT012",
+    type: "outcome",
+    amount: 25000000,
+    date: "2026-11-18",
+    time: "17:15:29",
+    accountName: "NGUYEN VAN BAN",
+    accountNumber: "8899860730",
+    description:
+        "NGUYENTU3F9M1L",
+    code: "FT26000000084726"
+},
+{
+    id: "IN012",
+    type: "income",
+    amount: 22900000,
+    date: "2026-11-18",
+    time: "09:27:34",
+    accountName: "DINH VAN PHUC",
+    accountNumber: "671925438",
+    description:
+        "DINH VAN PHUC DHPF8124 APPPC59 thanh toan",
+    code: "FT26197849221048"
+},
 
-
-        /* =========================
-           NGÀY 02/12/2026
-        ========================== */
-
-        {
-            id: "IN004",
-            type: "income",
-            amount: 850000,
-            date: "2026-12-02",
-            time: "23:40:20",
-            accountName: "PHAM MINH DUC",
-            accountNumber: "0911222333",
-            description:
-                "Hoan tien don hang",
-            code: "FT26197849221053"
-        },
-
-        {
-            id: "OUT004",
-            type: "outcome",
-            amount: 50000000,
-            date: "2026-12-02",
-            time: "21:59:38",
-            accountName: "LY TU LONG",
-            accountNumber: "0344651059",
-            description:
-                "DHangTPurlh",
-            code: "FT26197849221054"
-        },
-
-        {
-            id: "IN005",
-            type: "income",
-            amount: 1500000,
-            date: "2026-12-01",
-            time: "15:10:44",
-            accountName: "VU QUANG HUY",
-            accountNumber: "0933444555",
-            description:
-                "Chuyen khoan tien coc",
-            code: "FT26197849221055"
-        },
-
-        {
-            id: "OUT005",
-            type: "outcome",
-            amount: 1200000,
-            date: "2026-12-01",
-            time: "14:22:19",
-            accountName: "NGUYEN THI LAN",
-            accountNumber: "19035669878021",
-            description:
-                "Chuyen khoan thanh toan",
-            code: "FT26197849221056"
-        },
-
-
-        /* =========================
-           NGÀY 30/11/2026
-        ========================== */
-
-        {
-            id: "IN006",
-            type: "income",
-            amount: 3000000,
-            date: "2026-11-30",
-            time: "13:18:08",
-            accountName: "BUI VAN NAM",
-            accountNumber: "0977555444",
-            description:
-                "Thanh toan hop dong",
-            code: "FT26197849221057"
-        },
-
-        {
-            id: "OUT006",
-            type: "outcome",
-            amount: 55555,
-            date: "2026-11-30",
-            time: "12:54:39",
-            accountName: "TRAN VAN TAM",
-            accountNumber: "6620177229999",
-            description:
-                "Chuyen tien D2 GG6R4F/803664",
-            code: "FT26197849221058"
-        },
-
-        {
-            id: "IN007",
-            type: "income",
-            amount: 700000,
-            date: "2026-11-30",
-            time: "11:35:23",
-            accountName: "DANG NGOC HA",
-            accountNumber: "0909111222",
-            description:
-                "Hoan tien giao dich",
-            code: "FT26197849221059"
-        },
-
-        {
-            id: "OUT007",
-            type: "outcome",
-            amount: 20000000,
-            date: "2026-11-30",
-            time: "07:09:03",
-            accountName: "VO MINH SON",
-            accountNumber: "25880711",
-            description:
-                "xm8102473180741",
-            code: "FT26197849221060"
-        },
-
-        /* =========================
-           NGÀY 29/11/2026
-        ========================== */
-
-        {
-            id: "IN008",
-            type: "income",
-            amount: 4250000,
-            date: "2026-11-29",
-            time: "09:48:31",
-            accountName: "NGUYEN NHAT MINH",
-            accountNumber: "0944555666",
-            description:
-                "Chuyen khoan thanh toan",
-            code: "FT26197849221061"
-        },
-
-        {
-            id: "OUT008",
-            type: "outcome",
-            amount: 980000,
-            date: "2026-11-29",
-            time: "08:40:17",
-            accountName: "TRINH THI HOA",
-            accountNumber: "19035669878023",
-            description:
-                "Thanh toan hoa don",
-            code: "FT26197849221062"
-        },
-
-
-        /* =========================
-           NGÀY 28/11/2026
-        ========================== */
-
-        {
-            id: "IN009",
-            type: "income",
-            amount: 1250000,
-            date: "2026-11-28",
-            time: "21:16:52",
-            accountName: "LE QUOC BAO",
-            accountNumber: "0922333444",
-            description:
-                "Thanh toan don hang",
-            code: "FT26197849221063"
-        },
-
-        {
-            id: "OUT009",
-            type: "outcome",
-            amount: 600000,
-            date: "2026-11-28",
-            time: "20:05:29",
-            accountName: "PHAN ANH TU",
-            accountNumber: "19035669878024",
-            description:
-                "Chuyen tien ca nhan",
-            code: "FT26197849221064"
-        },
-
-
-        /* =========================
-           NGÀY 27/11/2026
-        ========================== */
-
-        {
-            id: "IN010",
-            type: "income",
-            amount: 9900000,
-            date: "2026-11-27",
-            time: "18:44:16",
-            accountName: "DOAN MINH QUAN",
-            accountNumber: "0966777888",
-            description:
-                "Thanh toan hop dong dich vu",
-            code: "FT26197849221065"
-        },
-
-        {
-            id: "OUT010",
-            type: "outcome",
-            amount: 2100000,
-            date: "2026-11-27",
-            time: "17:32:41",
-            accountName: "TRAN THI THU",
-            accountNumber: "19035669878025",
-            description:
-                "Chuyen khoan thanh toan",
-            code: "FT26197849221066"
-        }
     ];
 
 
