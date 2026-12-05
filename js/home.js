@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         hiddenBalance.textContent =
             isBalanceVisible
-                ? "47,690,374"
+                ? "392,736,143"
                 : "*** ***";
 
         if (icon) {
