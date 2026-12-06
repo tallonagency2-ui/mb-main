@@ -492,15 +492,15 @@ function formatMoney(value) {
 }
 
     function formatDate(dateString) {
-        if (!dateString) {
-            return "";
-        }
-
-        const [year, month, day] =
-            dateString.split("-");
-
-        return `day/{month}/${year}`;
+    if (!dateString) {
+        return "";
     }
+
+    const [year, month, day] =
+        dateString.split("-");
+
+    return `${day}/${month}/${year}`;
+}
 
     function formatDateTime(item) {
         return `${formatDate(item.date)} ${item.time}`;
@@ -601,15 +601,15 @@ function formatMoney(value) {
                         }
                     </span>
 
-                    <strong
-                        class="transaction-amount ${
-                            isIncome
-                                ? "income"
-                                : ""
-                        }"
-                    >
-                        getTransactionSign(item){formatMoney(item.amount)}
-                    </strong>
+                   <strong
+    class="transaction-amount ${
+        isIncome
+            ? "income"
+            : ""
+    }"
+>
+    ${getTransactionSign(item)}${formatMoney(item.amount)}
+</strong>
 
                 </div>
 
@@ -621,17 +621,8 @@ function formatMoney(value) {
                             ${item.accountName}
                         </p>
 
-                      <span>
+                     <span>
     ${cutDescription(item.description)}
-    function cutDescription(text, maxLength = 38) {
-    if (!text) return "";
-
-    if (text.length <= maxLength) {
-        return text;
-    }
-
-    return text.substring(0, maxLength) + ",,,";
-}
 </span>
 
                     </div>
@@ -1332,7 +1323,6 @@ function cutDescription(text, maxLength = 38) {
         return text;
     }
 
-    return text.substring(0, maxLength) + ",,,";
+    return text.substring(0, maxLength) + "...";
 }
-
 
