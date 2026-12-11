@@ -241,7 +241,7 @@ document.addEventListener("DOMContentLoaded", () => {
         type: "outcome",
         amount: 1730000,
         date: "2026-12-06",
-        time: "12:13:25",
+        time: "12:13:27",
         accountName: "DO THANH DAT",
         accountNumber: "000934482",
         description: "Thanh toan vat tu 1272",
