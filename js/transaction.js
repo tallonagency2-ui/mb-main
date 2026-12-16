@@ -12,8 +12,6 @@ document.addEventListener("DOMContentLoaded", () => {
         /* =========================
            NGÀY 16/12/2026
         ========================== */
-
- // NGAY 14/12/2026
     {
         id: "IN001",
         type: "income",
