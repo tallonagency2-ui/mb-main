@@ -522,12 +522,12 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         id: "OUT023",
         type: "outcome",
-        amount: 77400000,
+        amount: 50000000,
         date: "2026-11-23",
-        time: "18:21:05",
-        accountName: "DINH DUC HIEU",
-        accountNumber: "000945434",
-        description: "Chi phi van chuyen 1623",
+        time: "18:47:47",
+        accountName: "TRAN HONG MAN",
+        accountNumber: "27681981",
+        description: "chuyen khoan BN86767955",
         code: "FT00000050859818"
     },
     {
