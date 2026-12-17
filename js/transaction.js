@@ -670,6 +670,20 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "Thanh toan dich vu 1824",
         code: "FT00000055617317"
     },
+
+{
+        id: "OUT029",
+        type: "outcome",
+        amount: 50000000,
+        date: "2026-11-19",
+        time: "22:14:52",
+        accountName: "HOANG THI BAC",
+        accountNumber: "5517101995",
+        description: "TIEN7154GT",
+        code: "FT00000063140554"
+    },
+
+        
     {
         id: "IN022",
         type: "income",
