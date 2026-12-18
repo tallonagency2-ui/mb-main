@@ -46,9 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "thanh toan tien hang",
         code: "FT00000074523027"
     },
-
-
-        
+   
 
         {
         id: "OUT005",
@@ -62,6 +60,43 @@ document.addEventListener("DOMContentLoaded", () => {
         code: "FT00000074523027"
     },
 
+ {
+        id: "OUT001",
+        type: "outcome",
+        amount: 50000000,
+        date: "2026-12-18",
+        time: "00:40:51",
+        accountName: "NGUYEN HOANG UT",
+        accountNumber: "0984317452",
+        description: "chuyen tien abd6er886d",
+        code: "FT00000096527710"
+    },
+
+{
+        id: "IN001",
+        type: "income",
+        amount: 53000000,
+        date: "2026-12-18",
+        time: "00:37:42",
+        accountName: "VO THANH AN",
+        accountNumber: "000238830",
+        description: "Chuyen khoan tien coc 1069",
+        code: "FT00000057191575"
+    },
+
+{
+        id: "IN001",
+        type: "income",
+        amount: 100000000,
+        date: "2026-12-18",
+        time: "00:36:43",
+        accountName: "VO THANH AN",
+        accountNumber: "000238830",
+        description: "Chuyen khoan tien coc 1069",
+        code: "FT00000057191575"
+    },
+
+        
     // NGAY 17/12/2026          
         {
         id: "OUT001",
