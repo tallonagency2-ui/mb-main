@@ -10,9 +10,36 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const transactions = [
         /* =========================
-           NGÀY 18/12/2026
+           NGÀY 19/12/2026
         ========================== */
+   
+     {
+        id: "OUT008",
+        type: "outcome",
+        amount: 20000000,
+        date: "2026-12-19",
+        time: "08:03:27",
+        accountName: "NGUYEN NHAT DAT",
+        accountNumber: "000186572",
+        description: "chuyen tien VG35485205",
+        code: "FT00000093773861"
+    },
     {
+        id: "OUT009",
+        type: "outcome",
+        amount: 18170000,
+        date: "2026-12-19",
+        time: "07:46:29",
+        accountName: "LE NHAT VINH",
+        accountNumber: "000104750",
+        description: "chuyen tien MP02183027",
+        code: "FT00000074280888"
+    },
+        
+      // NGAY 18/12/2026          
+      
+               
+        {
         id: "IN001",
         type: "income",
         amount: 21000000,
