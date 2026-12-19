@@ -16,9 +16,9 @@ document.addEventListener("DOMContentLoaded", () => {
      {
         id: "OUT008",
         type: "outcome",
-        amount: 20000000,
+        amount: 12000000,
         date: "2026-12-19",
-        time: "08:03:10",
+        time: "10:07:10",
         accountName: "NGUYEN NHAT DAT",
         accountNumber: "000186572",
         description: "chuyen tien VG35485205",
@@ -27,12 +27,12 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         id: "OUT009",
         type: "outcome",
-        amount: 18170000,
+        amount: 7000000,
         date: "2026-12-19",
-        time: "07:46:05",
+        time: "05:43:02",
         accountName: "LE NHAT VINH",
         accountNumber: "000104750",
-        description: "chuyen tien MP02183027",
+        description: "DINH THUY KIEU TRANG 79774121",
         code: "FT00000074280888"
     },
         
@@ -139,9 +139,9 @@ document.addEventListener("DOMContentLoaded", () => {
         {
         id: "OUT001",
         type: "outcome",
-        amount: 3400000,
+        amount: 4300000,
         date: "2026-12-17",
-        time: "20:19:23",
+        time: "19:36:23",
         accountName: "NGUYEN HOANG UT",
         accountNumber: "0984317452",
         description: "chuyen tien abk22bgkb3",
@@ -151,9 +151,9 @@ document.addEventListener("DOMContentLoaded", () => {
 {
         id: "IN001",
         type: "income",
-        amount: 17000000,
+        amount: 19000000,
         date: "2026-12-17",
-        time: "19:56:33",
+        time: "17:22:33",
         accountName: "VO THANH AN",
         accountNumber: "000238830",
         description: "Chuyen khoan tien coc 1069",
@@ -163,7 +163,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         id: "OUT002",
         type: "outcome",
-        amount: 7900000,
+        amount: 11000000,
         date: "2026-12-17",
         time: "14:54:17",
         accountName: "NGUYEN VAN HUY",
@@ -175,12 +175,12 @@ document.addEventListener("DOMContentLoaded", () => {
 {
         id: "OUT002",
         type: "outcome",
-        amount: 35000000,
+        amount: 7000000,
         date: "2026-12-17",
-        time: " 00:11:34",
+        time: " 06:33:32",
         accountName: "NGUYEN BA HUNG",
         accountNumber: "80003428470",
-        description: "chuyentien 8MM006",
+        description: "chuyen tien FX10425566",
         code: "FT00000078869633"
     }, 
         
@@ -199,9 +199,9 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         id: "IN002",
         type: "income",
-        amount: 15800000,
+        amount: 14000000,
         date: "2026-12-16",
-        time: "19:04:39",
+        time: "10:47:39",
         accountName: "BUI VAN QUAN",
         accountNumber: "000330339",
         description: "Thanh toan cong no 1100",
@@ -258,21 +258,21 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         id: "OUT007",
         type: "outcome",
-        amount: 20000000,
+        amount: 14000000,
         date: "2026-12-15",
-        time: "18:42:31",
+        time: "16:41:02",
         accountName: "HUYNH VAN NHIEU",
         accountNumber: "27187321",
-        description: "ZBNAMR2W",
+        description: "KK274JWV",
         code: "FT00000080765365"
     },
 
-    // NGAY 13/12/2026
+    // NGAY 14/12/2026
     {
         id: "OUT008",
         type: "outcome",
         amount: 36520000,
-        date: "2026-12-13",
+        date: "2026-12-14",
         time: "17:04:05",
         accountName: "NGUYEN NHAT DAT",
         accountNumber: "000186572",
@@ -283,7 +283,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "OUT009",
         type: "outcome",
         amount: 18170000,
-        date: "2026-12-13",
+        date: "2026-12-14",
         time: "16:22:29",
         accountName: "LE NHAT VINH",
         accountNumber: "000104750",
@@ -294,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "IN003",
         type: "income",
         amount: 11350000,
-        date: "2026-12-13",
+        date: "2026-12-14",
         time: "11:08:38",
         accountName: "DO NGOC NAM",
         accountNumber: "000140371",
@@ -305,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "OUT010",
         type: "outcome",
         amount: 16700000,
-        date: "2026-12-13",
+        date: "2026-12-14",
         time: "08:17:44",
         accountName: "PHAM THI HIEN",
         accountNumber: "28386781",
@@ -313,12 +313,12 @@ document.addEventListener("DOMContentLoaded", () => {
         code: "FT00000044398334"
     },
 
-    // NGAY 12/12/2026
+    // NGAY 13/12/2026
     {
         id: "IN004",
         type: "income",
         amount: 30360000,
-        date: "2026-12-12",
+        date: "2026-12-13",
         time: "22:28:51",
         accountName: "NGUYEN THI VINH",
         accountNumber: "000964452",
@@ -329,7 +329,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "OUT011",
         type: "outcome",
         amount: 23290000,
-        date: "2026-12-12",
+        date: "2026-12-13",
         time: "15:18:29",
         accountName: "LE ANH QUAN",
         accountNumber: "000200738",
