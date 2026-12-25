@@ -295,21 +295,21 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         id: "OUT011",
         type: "outcome",
-        amount: 23290000,
+        amount: 35000000,
         date: "2026-12-19",
-        time: "15:18:29",
-        accountName: "LE ANH QUAN",
-        accountNumber: "000200738",
-        description: "Thanh toan hoa don 1243",
+        time: "12:33:37",
+        accountName: "TRAN TUAN ANH",
+        accountNumber: "411689506",
+        description: "chuyen tien abd6erlq",
         code: "FT00000014625385"
     },
 
-    // NGAY 11/12/2026
+    // NGAY 18/12/2026
     {
         id: "OUT012",
         type: "outcome",
         amount: 29110000,
-        date: "2026-12-11",
+        date: "2026-12-18",
         time: "17:05:43",
         accountName: "DINH THI AN",
         accountNumber: "000897761",
@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "OUT013",
         type: "outcome",
         amount: 1730000,
-        date: "2026-12-11",
+        date: "2026-12-18",
         time: "12:13:27",
         accountName: "DO THANH DAT",
         accountNumber: "000934482",
@@ -331,7 +331,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "IN005",
         type: "income",
         amount: 65310000,
-        date: "2026-12-11",
+        date: "2026-12-18",
         time: "07:08:44",
         accountName: "TRINH HOANG LONG",
         accountNumber: "000381509",
@@ -339,12 +339,24 @@ document.addEventListener("DOMContentLoaded", () => {
         code: "FT00000091308159"
     },
 
-    // NGAY 10/12/2026
+{
+        id: "OUT013",
+        type: "outcome",
+        amount: 50000000,
+        date: "2026-12-18",
+        time: "00:40:41",
+        accountName: "TRAN TUAN ANH",
+        accountNumber: "411689506",
+        description: "chuyen tien abd6er886d",
+        code: "FT00000083223155"
+    },
+
+    // NGAY 17/12/2026
     {
         id: "OUT014",
         type: "outcome",
         amount: 58290000,
-        date: "2026-12-10",
+        date: "2026-12-17",
         time: "23:14:31",
         accountName: "HO VAN DUNG",
         accountNumber: "000376719",
@@ -355,7 +367,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "OUT015",
         type: "outcome",
         amount: 2410000,
-        date: "2026-12-10",
+        date: "2026-12-17",
         time: "20:17:14",
         accountName: "DO MINH HIEU",
         accountNumber: "000700542",
@@ -366,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "IN006",
         type: "income",
         amount: 56140000,
-        date: "2026-12-10",
+        date: "2026-12-17",
         time: "18:22:56",
         accountName: "TRINH THI QUAN",
         accountNumber: "000765861",
@@ -374,12 +386,12 @@ document.addEventListener("DOMContentLoaded", () => {
         code: "FT00000074806347"
     },
 
-    // NGAY 09/12/2026
+    // NGAY 16/12/2026
     {
         id: "OUT016",
         type: "outcome",
         amount: 45160000,
-        date: "2026-12-09",
+        date: "2026-12-16",
         time: "23:14:43",
         accountName: "DO THANH SON",
         accountNumber: "000361683",
@@ -390,7 +402,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "IN007",
         type: "income",
         amount: 76950000,
-        date: "2026-12-09",
+        date: "2026-12-16",
         time: "23:04:03",
         accountName: "PHAN VAN AN",
         accountNumber: "000804837",
@@ -401,7 +413,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "IN008",
         type: "income",
         amount: 17720000,
-        date: "2026-12-09",
+        date: "2026-12-16",
         time: "22:35:18",
         accountName: "VU HOANG PHUC",
         accountNumber: "000472558",
@@ -412,7 +424,7 @@ document.addEventListener("DOMContentLoaded", () => {
         id: "OUT017",
         type: "outcome",
         amount: 25001000,
-        date: "2026-12-09",
+        date: "2026-12-16",
         time: "19:28:13",
         accountName: "VU HOANG MINH",
         accountNumber: "24619671",
