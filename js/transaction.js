@@ -10,9 +10,173 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const transactions = [
         /* =========================
-           NGÀY 25/12/2026
+           NGÀY 30/12/2026
         ========================== */
 
+{
+        id: "OUT005",
+        type: "outcome",
+        amount: 11000000,
+        date: "2026-12-30",
+        time: "08:41:33",
+        accountName: "PHAM QUOC THAO",
+        accountNumber: "000468608",
+        description: "Thanh toan tien hang 1107",
+        code: "FT00000074523027"
+    },
+
+{
+        id: "OUT016",
+        type: "outcome",
+        amount: 7500000,
+        date: "2026-12-30",
+        time: "06:14:43",
+        accountName: "DO THANH SON",
+        accountNumber: "000361683",
+        description: "Thanh toan tien hang 1361",
+        code: "FT00000021462527"
+    },
+
+  // NGAY 29/12/2026
+    {
+        id: "OUT016",
+        type: "outcome",
+        amount: 14000000,
+        date: "2026-12-29",
+        time: "20:14:43",
+        accountName: "DO THANH SON",
+        accountNumber: "000361683",
+        description: "Thanh toan tien hang 1361",
+        code: "FT00000021462527"
+    },
+    {
+        id: "IN007",
+        type: "income",
+        amount: 22400000,
+        date: "2026-12-29",
+        time: "11:04:03",
+        accountName: "PHAN VAN AN",
+        accountNumber: "000804837",
+        description: "Thanh toan don hang 1385",
+        code: "FT00000029874375"
+    },
+    {
+        id: "IN008",
+        type: "income",
+        amount: 5000000,
+        date: "2026-12-29",
+        time: "09:35:18",
+        accountName: "VU HOANG PHUC",
+        accountNumber: "000472558",
+        description: "Nhan tien ho tro 1392",
+        code: "FT00000016566568"
+    },
+// NGAY 28/12/2026
+    {
+        id: "OUT012",
+        type: "outcome",
+        amount: 9000000,
+        date: "2026-12-28",
+        time: "17:43:21",
+        accountName: "DINH THI AN",
+        accountNumber: "000897761",
+        description: "Thanh toan hop dong 1269",
+        code: "FT00000061079440"
+    },
+    {
+        id: "OUT013",
+        type: "outcome",
+        amount: 50000000,
+        date: "2026-12-28",
+        time: "14:58:22",
+        accountName: "TRAN QUAN NGOC",
+        accountNumber: "28973311",
+        description: "TAN THI TUONG LAI chuyen",
+        code: "FT00000083223155"
+    },
+    {
+        id: "IN005",
+        type: "income",
+        amount: 11000000,
+        date: "2026-12-28",
+        time: "10:25:53",
+        accountName: "TRINH HOANG LONG",
+        accountNumber: "000381509",
+        description: "Chuyen khoan tien coc 1300",
+        code: "FT00000091308159"
+    },
+
+  // NGAY 27/12/2026
+    {
+        id: "OUT016",
+        type: "outcome",
+        amount: 45160000,
+        date: "2026-12-27",
+        time: "23:14:43",
+        accountName: "DO THANH SON",
+        accountNumber: "000361683",
+        description: "Thanh toan tien hang 1361",
+        code: "FT00000021462527"
+    },
+    {
+        id: "IN007",
+        type: "income",
+        amount: 76950000,
+        date: "2026-12-27",
+        time: "23:04:03",
+        accountName: "PHAN VAN AN",
+        accountNumber: "000804837",
+        description: "Thanh toan don hang 1385",
+        code: "FT00000029874375"
+    },
+    {
+        id: "IN008",
+        type: "income",
+        amount: 17720000,
+        date: "2026-12-27",
+        time: "22:35:18",
+        accountName: "VU HOANG PHUC",
+        accountNumber: "000472558",
+        description: "Nhan tien ho tro 1392",
+        code: "FT00000016566568"
+    },
+    {
+        id: "OUT017",
+        type: "outcome",
+        amount: 25001000,
+        date: "2026-12-27",
+        time: "19:28:13",
+        accountName: "VU HOANG MINH",
+        accountNumber: "24619671",
+        description: " chuyen khoan XT43202035",
+        code: "FT00000060875431"
+    },        
+ // NGAY 26/11/2026
+    {
+        id: "OUT031",
+        type: "outcome",
+        amount: 51920000,
+        date: "2026-11-26",
+        time: "18:18:53",
+        accountName: "DINH HOANG MAI",
+        accountNumber: "000639492",
+        description: "Thanh toan tien hang 1948",
+        code: "FT00000080363126"
+    },
+    {
+        id: "IN026",
+        type: "income",
+        amount: 41740000,
+        date: "2026-11-26",
+        time: "14:07:28",
+        accountName: "PHAN MINH HIEU",
+        accountNumber: "000776255",
+        description: "Tien hang dot 2 1962",
+        code: "FT00000043384306"
+    },
+        
+ // NGAY 25/12/2026
+        
 {
         id: "OUT008",
         type: "outcome",
@@ -40,6 +204,18 @@ document.addEventListener("DOMContentLoaded", () => {
  // NGAY 24/12/2026
 
 {
+        id: "OUT008",
+        type: "outcome",
+        amount: 5000000,
+        date: "2026-12-24",
+        time: "21:39:23",
+        accountName: "CAO THI MY NHUNG",
+        accountNumber: "80003900764",
+        description: "1798123101142459023",
+        code: "FT00000093773861"
+    },
+        
+{
         id: "IN001",
         type: "income",
         amount: 15000000,
@@ -62,26 +238,16 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "Chuyen khoan tien coc 1069",
         code: "FT00000057191575"
     },   
-     {
-        id: "OUT008",
-        type: "outcome",
-        amount: 17600000,
-        date: "2026-12-24",
-        time: "12:07:10",
-        accountName: "NGUYEN NHAT DAT",
-        accountNumber: "000186572",
-        description: "chuyen tien VG35485205",
-        code: "FT00000093773861"
-    },
+     
     {
         id: "OUT009",
         type: "outcome",
-        amount: 20000000,
+        amount: 50000000,
         date: "2026-12-24",
-        time: "04:32:37",
-        accountName: "NGUYEN VAN NGOC",
-        accountNumber: "41634537",
-        description: "TIEN1576UGHL",
+        time: "16:06:54",
+        accountName: "CHEN TZU MEI",
+        accountNumber: "8829697899",
+        description: "NGUYEN2YP2QJQ",
         code: "FT00000074280888"
     },
         
@@ -168,7 +334,7 @@ document.addEventListener("DOMContentLoaded", () => {
         type: "income",
         amount: 14000000,
         date: "2026-12-22",
-        time: "10:47:39",
+        time: "19:47:39",
         accountName: "BUI VAN QUAN",
         accountNumber: "000330339",
         description: "Thanh toan cong no 1100",
@@ -178,12 +344,12 @@ document.addEventListener("DOMContentLoaded", () => {
         {
         id: "OUT005",
         type: "outcome",
-        amount: 35000000,
+        amount: 13000000,
         date: "2026-12-22",
-        time: "09:01:56",
-        accountName: "NGUYEN TRUC NHA",
-        accountNumber: "101888154788",
-        description: "MADONSBWWA",
+        time: "15:03:17",
+        accountName: "TRAN QUAN NGOC",
+        accountNumber: "28973311",
+        description: "FD4667124760",
         code: "FT00000074523027"
     },
 
